@@ -5,7 +5,7 @@ Welcome to the CGSSGuide wiki!
 Open the folder CGSSGuide/ja.lproj (Japanese as example), you can see the files below: 
 
 | File name | Description|
-| ------- | :------ |
+| :------- | :------ |
 | InfoPlist.strings       | Localizable strings for some app settings
 | LaunchScreen.strings    | Localizable strings for launch screen, unused now
 | Localizable.strings     | Localizable strings for all strings in code
