@@ -1,8 +1,8 @@
-Welcome to the CGSSGuide wiki!
+Welcome to the DereGuide wiki!
 
 ## About Localization
 
-Open the folder CGSSGuide/ja.lproj (Japanese as example), you can see the files below: 
+Open the folder DereGuide/ja.lproj (Japanese as example), you can see the files below: 
 
 | File name | Description|
 | :------- | :------ |
